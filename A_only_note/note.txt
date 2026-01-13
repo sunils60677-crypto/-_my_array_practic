@@ -1,0 +1,4 @@
+js is a dynamic type language 
+memory have two type 
+** stack (use for Primitive)
+** heap (NoN- primitive )
